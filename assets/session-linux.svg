@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="226" viewBox="0 0 760 226" role="img" aria-labelledby="title desc">
   <title id="title">Luan Floriano — Software Engineer</title>
-  <desc id="desc">Luan Floriano — Software Engineer. I’m a software engineering undergraduate focused on backend development. I build software to solve real-world problems and share what I learn along the way.</desc>
+  <desc id="desc">Luan Floriano — Software Engineer. I’m a software engineering undergraduate focused on backend engineering. I build software to solve real-world problems and share what I learn along the way.</desc>
   <defs>
     <radialGradient id="background" cx="82%" cy="0%" r="110%">
       <stop stop-color="#122640"/><stop offset="1" stop-color="#111923"/>
@@ -22,7 +22,7 @@
   </g>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
     <text x="24" y="114" font-size="30" font-weight="700" fill="#f0f6fc">Luan Floriano</text>
-    <text x="24" y="174" font-size="15" fill="#aebac8">I’m a software engineering undergraduate focused on backend development. I build software</text>
+    <text x="24" y="174" font-size="15" fill="#aebac8">I’m a software engineering undergraduate focused on backend engineering. I build software</text>
     <text x="24" y="197" font-size="15" fill="#aebac8">to solve real-world problems and share what I learn along the way.</text>
   </g>
 </svg>

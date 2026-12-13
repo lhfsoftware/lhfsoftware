@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 520px)" srcset="./assets/session-linux-mobile.svg">
-  <img src="./assets/session-linux.svg" alt="Luan Floriano — Software Engineer. I’m a software engineering undergraduate focused on backend development. I build software to solve real-world problems and share what I learn along the way." width="100%">
+  <img src="./assets/session-linux.svg" alt="Luan Floriano — Software Engineer. I’m a software engineering undergraduate focused on backend engineering. I build software to solve real-world problems and share what I learn along the way." width="100%">
 </picture>
 
 ### Topics
@@ -22,4 +22,4 @@
 
 <img src="./assets/divider.svg" alt="" width="100%" height="1">
 
-<p align="center"><img src="./assets/mantra.svg" width="265" alt="Learn. Build. Share. Improve."></p>
+<p align="center"><img src="./assets/mantra.svg" width="265" alt="Learn. Build. Share."></p>
